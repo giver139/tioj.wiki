@@ -19,10 +19,10 @@ This method will install TIOJ onto the machine itself. Note that this means the 
 To run the installation, make sure the current user has `sudo` privileges, and run the provided installation script:
 
 ```
-curl -sSL https://raw.githubusercontent.com/TIOJ-INFOR-Online-Judge/tioj/main/scripts/install.sh | DB_PASSWORD=some_password bash -s
+curl -sSL https://raw.githubusercontent.com/giver139/tioj/main/scripts/install.sh | DB_PASSWORD=some_password bash -s
 ```
 
-It is recommended to run this script on a freshly-installed machine. This script will install both the web server (by `passenger-install-nginx-module`) and the [judge client](https://github.com/TIOJ-INFOR-Online-Judge/tioj-judge), and start & enable them via systemd.
+It is recommended to run this script on a freshly-installed machine. This script will install both the web server (by `passenger-install-nginx-module`) and the [judge client](https://github.com/giver139/tioj-judge), and start & enable them via systemd.
 
 The systemd service names are `nginx.service` and `tioj-judge.service`. The configuration files are located at `/opt/nginx/conf` and `/etc/tioj-judge.conf`. You can modify them and reload/restart the services.
 
